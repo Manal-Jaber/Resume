@@ -1,0 +1,49 @@
+{
+    "name": "Manal Jaber-Shehayeb",
+    "image": {
+        "src": "/avatars/manal.webp",
+        "srcStatic": "/avatars/manal-static.webp",
+        "alt": "manal",
+        "width": 60,
+        "height": 60
+    },
+    "navbarData": [
+        {
+            "label": "Home",
+            "href": "/"
+        },
+        {
+            "label": "Work",
+            "href": "/work"
+        },
+        {
+            "label": "Education",
+            "href": "/education"
+        },
+        {
+            "label": "Skills",
+            "href": "/skills"
+        },
+        {
+            "label": "Projects",
+            "href": "/projects"
+        }
+    ],
+    "socialData": [
+        {
+            "label": "LinkedIn",
+            "icon": "linkedin",
+            "href": "https://www.linkedin.com/in/manal-jaber/"
+        },
+        {
+            "label": "Github",
+            "icon": "github",
+            "href": "https://github.com/Manal-Jaber"
+        },
+        {
+            "label": "Gmail",
+            "icon": "envelope",
+            "href": "mailto:manal.jaber.dev@gmail.com"
+        }
+    ]
+}

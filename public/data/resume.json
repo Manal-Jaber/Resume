@@ -1,0 +1,129 @@
+{
+  "name": "Manal Jaber-Shehayeb",
+  "title": "Software Engineer",
+  "summary": "Mid-level frontend developer with proven 4+ years of experience in delivering high quality interactive web applications. Known for producing pixel-perfect, cleanly coded and well documented websites. Passionate about programming and building online solutions. Previous roles include teaching and research in Physics, developing strong interpersonal, soft and technical skills.",
+  "contact": {
+    "phone": "+96171527943",
+    "email": "manal.jaber.dev@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/manal-jaber/",
+    "github": "https://github.com/Manal-Jaber",
+    "location": "Lebanon"
+  },
+  "experience": [
+    {
+      "company": "VML",
+      "website": "https://www.vml.com/",
+      "role": "Frontend Software Engineer",
+      "period": "2021 – Present",
+      "location": "Remote",
+      "description": "Building high quality interactive web applications for major regional and international clients. Working with modern frontend technologies to deliver pixel-perfect, responsive, and accessible web experiences.",
+      "highlights": [
+        "Developed and maintained frontend applications for enterprise clients",
+        "Built responsive, accessible web experiences with React, Next.js, and TypeScript",
+        "Collaborated with cross-functional teams including designers, backend engineers, and product managers",
+        "Ensured pixel-perfect implementation of design specifications"
+      ],
+      "clients": [
+        { "name": "Aldar", "url": "https://aldar.com/" },
+        { "name": "ATLP", "url": "https://www.atlp.ae/" },
+        { "name": "FAB", "url": "https://www.bankfab.com/en-ae" },
+        { "name": "New Murabba", "url": "https://newmurabba.com/" },
+        { "name": "SNB", "url": "https://www.alahli.com/en/pages/personal-banking" }
+      ]
+    },
+    {
+      "company": "LearnOrg Global",
+      "website": "https://www.learnorg.global",
+      "role": "Full Stack Developer",
+      "period": "2020 – 2021",
+      "location": "Remote",
+      "description": "Worked as a full stack developer building an online learning platform. Developed both frontend and backend features to deliver a comprehensive educational experience.",
+      "highlights": [
+        "Built full stack features for an online learning platform",
+        "Developed RESTful APIs and integrated frontend with backend services",
+        "Contributed to system architecture and database design"
+      ]
+    },
+    {
+      "company": "Zaka AI",
+      "website": "https://zaka.ai/",
+      "role": "Software Developer",
+      "period": "2019 – 2020",
+      "location": "Lebanon",
+      "description": "Developed software solutions for an AI-focused company, building tools and applications for machine learning and data science workflows.",
+      "highlights": [
+        "Built web applications supporting AI and data science workflows",
+        "Developed desktop and mobile applications",
+        "Worked on data-driven features and visualizations"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Lebanese University",
+      "degree": "Master's Degree",
+      "field": "Nuclear and Subatomic Physics",
+      "period": "2014 – 2018",
+      "location": "Lebanon",
+      "description": "Completed a Master's in Nuclear and Subatomic Physics. Conducted research in cosmology and taught mathematics and physics at various institutions."
+    }
+  ],
+  "skills": [
+    {
+      "category": "Structure & Styling",
+      "skills": ["HTML", "CSS", "Bootstrap", "Tailwind CSS", "Material UI"]
+    },
+    {
+      "category": "Frontend",
+      "skills": ["JavaScript", "TypeScript", "React", "Next.js", "Angular", "jQuery"]
+    },
+    {
+      "category": "3D & Animation",
+      "skills": ["Three.js"]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Haunted House",
+      "description": "A 3D experience of a haunted house built for Halloween",
+      "href": "https://haunted-house-inky.vercel.app/"
+    },
+    {
+      "title": "Spiral Galaxy",
+      "description": "A 3D experience of a spiral galaxy combining astronomy with 3D visualization",
+      "href": "https://spiral-galaxy-tau.vercel.app/"
+    },
+    {
+      "title": "Newton Tree",
+      "description": "Get your revenge on Newton for discovering gravity",
+      "href": "https://newton-tree.vercel.app/"
+    },
+    {
+      "title": "Petstagram",
+      "description": "Social platform for animal lovers to share moments and pics of their pets"
+    },
+    {
+      "title": "E-Learning",
+      "description": "Online learning platform for students, teachers, and administration"
+    },
+    {
+      "title": "All Stitches",
+      "description": "E-commerce website for a crochet store"
+    },
+    {
+      "title": "Financial Tracker",
+      "description": "Financial application for company expense and income management"
+    },
+    {
+      "title": "Slaves to Sirens",
+      "description": "Portfolio website for the musical band Slaves To Sirens"
+    }
+  ],
+  "pages": [
+    { "path": "/", "label": "Home", "description": "Summary and introduction" },
+    { "path": "/work", "label": "Work", "description": "Professional work experience" },
+    { "path": "/education", "label": "Education", "description": "Education and academic background" },
+    { "path": "/skills", "label": "Skills", "description": "Technical skills and competencies" },
+    { "path": "/projects", "label": "Projects", "description": "Personal and side projects portfolio" }
+  ]
+}

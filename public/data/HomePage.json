@@ -1,0 +1,13 @@
+{
+    "titleTagText": "Get To Know Me",
+    "imageTextContainerData": {
+
+        "image": {
+            "imageName": "profile.jpg",
+            "alt": "my pic",
+            "width": 250,
+            "height": 250
+        },
+        "text": "Mid-level frontend developer with proven 4+ years of experience in delivering high quality interactive web applications. I am known to produce pixel-perfect, cleanly coded and well documented websites.\n I have been in love with programming and computers as long as I remember, and I like to put my earned skills into use to help others find online solutions for their needs.\nMy previous roles include teaching and research in Physics, which has helped me develop my interpersonal, soft and technical skills as well."
+    }
+}
