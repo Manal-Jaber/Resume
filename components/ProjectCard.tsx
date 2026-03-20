@@ -8,18 +8,10 @@ interface ProjectCardProps {
 
 export default function ProjectCard({ project }: ProjectCardProps) {
   const { image, title, description, href } = project;
+  const isLink = href && href !== "#";
 
-  const Wrapper = href && href !== "#" ? Link : "div";
-  const linkProps =
-    href && href !== "#"
-      ? { href, target: "_blank" as const, rel: "noopener noreferrer" }
-      : {};
-
-  return (
-    <Wrapper
-      {...linkProps}
-      className="group flex flex-col gap-3 rounded-lg border border-white/10 bg-white/5 p-4 transition-colors hover:bg-white/10"
-    >
+  const content = (
+    <>
       <div className="flex items-center justify-center rounded bg-white px-4 py-2">
         <CustomImage
           img={image}
@@ -30,6 +22,18 @@ export default function ProjectCard({ project }: ProjectCardProps) {
         {title}
       </h3>
       <p className="text-sm text-white/70">{description}</p>
-    </Wrapper>
+    </>
   );
+
+  const className = "group flex flex-col gap-3 rounded-lg border border-white/10 bg-white/5 p-4 transition-colors hover:bg-white/10";
+
+  if (isLink) {
+    return (
+      <Link href={href} target="_blank" rel="noopener noreferrer" className={className}>
+        {content}
+      </Link>
+    );
+  }
+
+  return <div className={className}>{content}</div>;
 }
